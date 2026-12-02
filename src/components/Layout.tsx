@@ -17,6 +17,14 @@ export default function Layout() {
 
           <div className="flex items-center gap-3">
             <Link
+              to="/wrapped"
+              className="pixel-font text-[10px] no-underline px-3 py-2 rounded-full text-white transition-transform hover:scale-105"
+              style={{ background: 'linear-gradient(90deg, #39d353, #58a6ff, #bc8cff)' }}
+              title="Your Git Wrapped"
+            >
+              &#127873;<span className="hidden md:inline"> Wrapped</span>
+            </Link>
+            <Link
               to="/leaderboard"
               className="pixel-font text-[10px] text-dark-muted hover:text-accent-yellow transition-colors no-underline hidden md:inline"
             >

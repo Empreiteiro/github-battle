@@ -8,6 +8,8 @@ import Embed from './pages/Embed';
 import TournamentView from './pages/TournamentView';
 import Leaderboard from './pages/Leaderboard';
 import Badges from './pages/Badges';
+import WrappedHome from './pages/WrappedHome';
+import WrappedStory from './pages/WrappedStory';
 
 function App() {
   return (
@@ -16,6 +18,9 @@ function App() {
         <Routes>
           {/* Embed route — no layout */}
           <Route path="/embed/:id" element={<Embed />} />
+
+          {/* Git Wrapped story — full screen, no layout */}
+          <Route path="/wrapped/:username" element={<WrappedStory />} />
 
           {/* Main routes with layout */}
           <Route element={<Layout />}>
@@ -26,6 +31,7 @@ function App() {
             <Route path="/tournament/:id" element={<TournamentView />} />
             <Route path="/leaderboard" element={<Leaderboard />} />
             <Route path="/badges" element={<Badges />} />
+            <Route path="/wrapped" element={<WrappedHome />} />
           </Route>
         </Routes>
       </BrowserRouter>
