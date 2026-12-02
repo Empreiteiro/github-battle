@@ -75,6 +75,22 @@ export default function Home() {
         </Link>
       </div>
 
+      {/* Git Wrapped banner */}
+      <Link
+        to="/wrapped"
+        className="group block mb-8 rounded-2xl p-[1px] no-underline"
+        style={{ background: 'linear-gradient(90deg, #39d353, #58a6ff, #bc8cff, #ff3cac)' }}
+      >
+        <div className="rounded-2xl bg-dark-card/95 px-5 py-4 flex items-center gap-4">
+          <span className="text-3xl group-hover:scale-110 transition-transform">&#127873;</span>
+          <div className="flex-1 min-w-0">
+            <p className="pixel-font text-[10px] text-accent-green m-0 mb-1">GIT WRAPPED IS HERE</p>
+            <p className="text-dark-text text-sm m-0">Your year in git: streaks, night-owl commits, arena nemesis and a dev archetype. Only slightly judgmental.</p>
+          </div>
+          <span className="text-dark-text font-bold whitespace-nowrap group-hover:translate-x-1 transition-transform">Unwrap &rarr;</span>
+        </div>
+      </Link>
+
       {/* Scoring info */}
       <div className="pixel-border bg-dark-card p-4 rounded-lg mb-8">
         <h3 className="pixel-font text-[10px] text-accent-yellow mb-3 text-center">SCORING SYSTEM</h3>
